@@ -1,0 +1,7 @@
+
+> pokedex@1.0.0 dev
+> npx tsc && node dist/main.js
+
+James' pokedex > Throwing a Pokeball at squirtle......
+squirtle escaped!
+James' pokedex > Closing the Pokedex... Goodbye!
